@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babinadh</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/56bdf2e055.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="Home">
+
+    <nav>
+        <a href="#" class="logo">Babinadh</a>
+
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#Resume">Resume</a></li>
+            <li><a href="#Projects">Projects</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-text">
+        <h1>I am Koutharapu Babinadh</h1>
+        <p>Cyber Security | Aspiring M.Tech Student</p>
+    </div>
+
+</header>
+
+<!-- ABOUT -->
+<section id="About">
+    <div class="about">
+        <div class="container">
+            <div class="row">
+
+                <!-- LEFT -->
+                <div class="about-col-1">
+                    <!-- ⚠️ Use relative path -->
+                    <img src="./ims/Babi.jpeg" alt="Babinadh">
+
+                    <div class="personal-details">
+                        <p><strong>Name:</strong> Koutharapu Babinadh</p>
+                        <p><strong>Profile:</strong> Cyber Security Student</p>
+                        <p><strong>Email:</strong> babinadhkoutharapu@gmail.com</p>
+                        <p><strong>Email:</strong> babinadh89@gmail.com</p>
+                        <p><strong>Location:</strong> Mangalagiri, Andhra Pradesh</p>
+                        <p><strong>Phone:</strong> +91 9440582876</p>
+                    </div>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="about-col-2">
+                    <h1>About Me</h1>
+                    <p>
+                        I am Koutharapu Babinadh, a passionate Cyber Security enthusiast preparing to pursue an M.Tech in Cyber Security. 
+                        I have worked on projects like hate speech detection using machine learning models such as BERT and CNN-RNN. 
+                        I enjoy solving real-world problems and continuously learning new technologies.
+                    </p>
+
+                    <!-- TABS -->
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('education', event)">Education</p>
+                        <p class="tab-links" onclick="opentab('languages', event)">Languages</p>
+                        <p class="tab-links" onclick="opentab('coresubjects', event)">Core Subjects</p>
+                        <p class="tab-links" onclick="opentab('certifications', event)">Certifications</p>
+                    </div>
+
+                    <!-- EDUCATION -->
+                    <div class="tab-contents active-tab" id="education">
+                        <ul>
+                            <li>
+                                <span>Bachelor Of Technology (CSE)</span><br>
+                                SRMAP University AP<br>
+                                2022 - 2026 (Ongoing)
+                            </li>
+                            <li>
+                                <span>Intermediate</span><br>
+                                vIBM Junior College<br>
+                                Percentage: 79.8%<br>
+                                2020 - 2022
+                            </li>
+                            <li>
+                                <span>SSC</span><br>
+                                Narayana English Medium School<br>
+                                CGPA: 9.8<br>
+                                2019 - 2020
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- LANGUAGES -->
+                    <div class="tab-contents" id="languages">
+                        <ul>
+                            <li><span>Programming Languages</span><br>C, C++, Python, Java</li>
+                            <li><span>Web Development</span><br>HTML, CSS, JavaScript, PHP, Node JS, Express JS</li>
+                            <li><span>Database</span><br>SQL, MongoDB, PostgreSQL</li>
+                            <li><span>Cryptography</span><br>AES, RSA, SHA-256</li>
+                            <li><span>Penetration Testing</span><br>Nmap, Metasploit, Burp Suite</li>
+                            <li><span>Blockchain</span><br>Ethereum, Solidity, Web3.js</li>
+                        </ul>
+                    </div>
+
+                    <!-- CORE SUBJECTS (SIDE BY SIDE) -->
+                    <div class="tab-contents" id="coresubjects">
+                        <div class="core-grid">
+                            <ul>
+                                <li><span>Computer Networks</span><br>Routing, Switching, Security</li>
+                                <li><span>Operating Systems</span><br>Process & Memory</li>
+                                <li><span>DBMS</span><br>SQL & Design</li>
+                                <li><span>Cyber Security</span><br>Ethical Hacking</li>
+                                <li><span>Machine Learning</span><br>CNN, RNN, BERT</li>
+                                <li><span>Cryptography</span><br>AES, RSA, SHA-256</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- CERTIFICATIONS -->
+                    <div class="tab-contents" id="certifications">
+                        <ul>
+                            <li>Cyber Security and Hacker Tactics Awareness Training</li>
+                            <li>Pentesting Web Applications</li>
+                            <li>TryHackMe Jr Penetration Tester</li>
+                            <li>NSS in SRMAP University</li>
+                            <li>Python Programming</li>
+                            <li>IEEE Research - Presidency University</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <div class="skills">
+        <div class="container">
+            <h1>Skills</h1>
+
+            <div class="skills-list">
+
+                <div class="skill-item">
+                    <i class="fas fa-code"></i>
+                    <h3>Programming</h3>
+                    <p>C, C++, Python, Java</p>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fas fa-globe"></i>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript</p>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fas fa-database"></i>
+                    <h3>Database</h3>
+                    <p>SQL, MongoDB</p>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Cyber Security</h3>
+                    <p>Ethical Hacking, Pentesting</p>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fas fa-robot"></i>
+                    <h3>Machine Learning</h3>
+                    <p>CNN, RNN, BERT</p>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-lock"></i>
+                    <h3>Cryptography</h3>
+                    <p>AES, RSA, SHA-256</p>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-cubes"></i>
+                    <h3>Blockchain</h3>
+                    <p>Ethereum, Solidity</p>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Networking</h3>
+                    <p>Routing, Switching</p>   
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-tools"></i>
+                    <h3>Penetration Testing</h3>
+                    <p>Nmap, Metasploit, Burp Suite</p> 
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Operating Systems</h3>
+                    <p>Process & Memory Management</p>  
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+</section>
+<!-- RESUME SECTION -->
+<section id="Resume">
+    <div class="resume">
+        <div class="container">
+
+            <h1>My Resume</h1>
+
+            <div class="resume-content">
+
+                <!-- SUMMARY -->
+                <h3>Summary</h3>
+                <p>
+                    A highly motivated and professional individual with strong
+                    problem-solving skills, committed to continuous learning and
+                    contributing effectively to collaborative and impactful projects.
+                    Passionate about Cyber Security and Digital Forensics, with a keen
+                    interest in pursuing advanced specialization in these domains.
+                </p>
+
+                <!-- INTERNSHIPS -->
+                <h3>Internships</h3>
+
+                <p>
+                    <strong>Summer Internship on Hate Speech Detection
+                    (May 2024 - Jul 2024)</strong><br><br>
+
+                    Explored hate speech detection using NLP techniques such as
+                    domain-specific embeddings and BERT. Worked on analyzing Arabic
+                    tweets using deep learning models to capture local and sequential
+                    patterns. Focused on optimizing AI models using precision,
+                    recall, F1-score, and AUC metrics while improving robustness
+                    in offensive content detection.
+                </p>
+
+                <p>
+                    <strong>Cyber Security Internship
+                    (Mar 2026 - Jun 2026)</strong><br><br>
+
+                    Gained hands-on experience in penetration testing,
+                    web application security, vulnerability assessment,
+                    and digital forensics. Worked on real-world projects
+                    and capstone execution while strengthening analytical
+                    and technical cybersecurity skills.
+                </p>
+
+                <!-- PROJECTS -->
+                <h3>Projects</h3>
+
+                <p>
+                    <strong>Work-Life Synergy Prediction Model</strong><br><br>
+
+                    Developed a machine learning model to predict and analyze
+                    work-life balance using demographic and professional parameters.
+                    Implemented algorithms such as Logistic Regression,
+                    Decision Tree, and Random Forest.
+                </p>
+
+                <p>
+                    <strong>Polymorphic Malware & Detection Evasion</strong><br><br>
+
+                    Simulated polymorphic malware behavior to study encryption,
+                    obfuscation, and code transformation techniques used to bypass
+                    antivirus signature-based detection systems.
+                </p>
+
+                <p>
+                    <strong>API Security Analysis</strong><br><br>
+
+                    Conducted an in-depth study of API security covering vulnerabilities,
+                    cyber threats, OWASP API Security Top 10 risks, attack vectors,
+                    and mitigation strategies.
+                </p>
+
+                <p>
+                    <strong>Password Hashing Techniques</strong><br><br>
+
+                    Compared password hashing algorithms such as MD5, SHA-1,
+                    and bcrypt while analyzing their strengths and weaknesses
+                    against modern cyberattacks and authentication threats.
+                </p>
+
+                <!-- RESEARCH -->
+                <h3>Research & Publications</h3>
+
+                <p>
+                    <strong>
+                        Enhancing Fingerprint Authentication:
+                        Liveliness Detection for Improved Security
+                    </strong><br><br>
+
+                    Presented at IEEE Conference Proceedings and awarded
+                    recognition for research contribution.
+                </p>
+
+                <p>
+                    <strong>
+                        Advancing Biometric Authentication:
+                        A Framework for Template Reconstruction Attack Detection
+                    </strong><br><br>
+
+                    Presented at International Conference on AI in Data Science
+                    and Deep Learning (ICIADL-26), Coimbatore.
+                </p>
+
+                <!-- CERTIFICATIONS -->
+                <h3>Certifications</h3>
+
+                <ul>
+                    <li>Pentesting Web Applications – Infosys Springboard (2025)</li>
+                    <li>Cyber Security and Hacker Tactics Awareness Training – Infosys Springboard (2025)</li>
+                    <li>Jr Penetration Tester Learning Path – TryHackMe (2025)</li>
+                    <li>Front-End Development Stream Training – IBM Skill Build (2024)</li>
+                </ul>
+
+                <!-- EDUCATION -->
+                <h3>Education</h3>
+
+                <ul>
+                    <li>
+                        Bachelor’s Degree in CSE - SRM University AP
+                        (2022 - 2026) | CGPA: 6.8/9.5
+                    </li>
+
+                    <li>
+                        Class 12th - vIBM Junior College (79.2%)
+                    </li>
+
+                    <li>
+                        Class 10th - Narayana English Medium School (97.83%)
+                    </li>
+                </ul>
+
+                <!-- SKILLS -->
+                <h3>Skills</h3>
+
+                <p>
+                    <strong>Programming Languages:</strong>
+                    C, C++, Python
+                </p>
+
+                <p>
+                    <strong>Web Development:</strong>
+                    HTML, CSS, JavaScript, PHP
+                </p>
+
+                <p>
+                    <strong>Tools:</strong>
+                    Git, GitHub, VS Code, Google Colab, Jupyter Notebook
+                </p>
+
+                <p>
+                    <strong>Soft Skills:</strong>
+                    Communication Skills, Problem-Solving, Active Listening
+                </p>
+
+                <p>
+                    <strong>Languages:</strong>
+                    English, Telugu, Hindi
+                </p>
+
+                <!-- DOWNLOAD BUTTON -->
+                <a href=".\CV\K.Babinadh new resume.pdf" download class="btn">
+                    Download Resume (PDF)
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+<!-- PROJECTS -->
+<section id="Projects">
+    <div class="container">
+        <h1 class="sub-title">Projects</h1>
+
+        <!-- TAB BUTTONS -->
+        <div class="project-tabs">
+            <button onclick="filterProjects('all')">All</button>
+            <button onclick="filterProjects('c')">C</button>
+            <button onclick="filterProjects('web')">Web</button>
+            <button onclick="filterProjects('cpp')">C++</button>
+            <button onclick="filterProjects('ml')">Machine Learning</button>
+            <button onclick="filterProjects('cyber')">Cyber Security</button>
+            <button onclick="filterProjects('dsa')">DSA</button>
+        </div>
+
+        <div class="project-list">
+
+            <!-- Project 1 -->
+            <div class="project" data-category="web">
+                <img src="./ims/car web.jpg">
+                <div class="layer">
+                    <h3>Car Rental System</h3>
+                    <p>Web-based system using HTML, CSS, JS</p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project" data-category="ml">
+                <img src="./ims/hate detection speech.jpeg">
+                <div class="layer">
+                    <h3>Hate Speech Detection</h3>
+                    <p>BERT + Deep Learning model</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project" data-category="ml">
+                <img src="./ims/Fringerprint.png">
+                <div class="layer">
+                    <h3>Fingerprint Authentication</h3>
+                    <p>Secure authentication system</p>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project" data-category="cyber">
+                <img src="./ims/Blockchain.jpeg">
+                <div class="layer">
+                    <h3>Blockchain Voting</h3>
+                    <p>Secure voting using blockchain</p>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project" data-category="c">
+                <img src="./ims/download (1).jpeg">
+                <div class="layer">
+                    <h3>Cricket Score Display</h3>
+                    <p>Real-time score app</p>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project" data-category="dsa">
+                <img src="./ims/tic tac toc.jpg">
+                <div class="layer">
+                    <h3>Tic Tac Toe</h3>
+                    <p>DSA-based game logic</p>
+                </div>
+            </div>
+            <div class="project" data-category="cpp">
+                <img src="./ims/Car-Rental web.png">
+                <div class="layer">
+                    <h3>Car Rental System</h3>
+                    <p>Console-based banking app</p>
+                </div>
+            </div>
+            <div class="project" data-category="cpp">
+                <img src="./ims/libary.jpg">
+                <div class="layer">
+                    <h3>Library Management</h3>
+                    <p>Console-based library app</p>
+                </div>
+            </div>
+            <div class="project" data-category="cyber">
+                <img src="./ims/Hashing.jpg">
+                <div class="layer">
+                    <h3>Hashing Algorithms</h3>
+                    <p>Implementation of SHA-256</p>
+                </div>
+
+            </div>
+            <div class="project" data-category="cyber">
+                <img src="./ims/polymorphic malware.jpg">
+                <div class="layer">
+                    <h3>Polymorphic Malware</h3>
+                    <p>Detection using machine learning</p>
+                </div>
+
+            </div>
+            <div class="project" data-category="cyber">
+                <img src="./ims/API.jpg">
+                <div class="layer">
+                    <h3>Secure API</h3>
+                    <p>Authentication & Authorization</p>
+                </div>
+
+
+
+        </div>
+    </div>
+</section>
+<!-- CONTACT -->
+<section id="Contact">
+    <div class="container">
+        <h1 class="sub-title">Contact</h1>
+
+        <div class="contact-info">
+
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h3>Address</h3>
+                    <p>Mangalagiri, Andhra Pradesh, India</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+91 9440582876</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p>babinadhkoutharapu@gmail.com</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CODING PROFILES -->
+        <div class="coding-profiles">
+
+            <a href="https://www.linkedin.com/in/babinadh-koutharapu-38a94b28a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BcfTlwnm2Rs2%2FwbtQT1GDWA%3D%3D" target="_blank" class="profile-card">
+                <i class="fab fa-linkedin"></i>
+                <h3>LinkedIn</h3>
+            </a>
+
+            <a href="https://github.com/Babinadh" target="_blank" class="profile-card">
+                <i class="fab fa-github"></i>
+                <h3>GitHub</h3>
+            </a>
+            <a href="https://leetcode.com/u/babinadh/#:~:text=Babinadh-,babinadh,-Rank" target="_blank" class="profile-card">
+                <i class="fab fa-leetcode"></i>
+                <h3>LeetCode</h3>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+<!-- JS -->
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname, event){
+        for(let tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(let tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+function filterProjects(category) {
+    let projects = document.querySelectorAll('.project');
+
+    projects.forEach(project => {
+        if (category === 'all') {
+            project.style.display = "block";
+        } else {
+            if (project.getAttribute('data-category') === category) {
+                project.style.display = "block";
+            } else {
+                project.style.display = "none";
+            }
+        }
+    });
+}
+</script>
+
+</body>
+</html>
